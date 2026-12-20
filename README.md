@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./file_00000000a28c81f487dd47343bd7e7a7.png" alt="Elan Must — Sovereign Diginthrope and the GFLO ecosystem" width="640">
+</p>
+
 <h1 align="center">ELAN MUST</h1>
 <p align="center"><strong>◈ SOVEREIGN DIGINTHROPE ◈</strong></p>
 <p align="center">IDENTITY · INTELLIGENCE · SOVEREIGNTY · EVOLUTION</p>
@@ -11,9 +15,9 @@
 
 ### 🫆 Identity before technology
 
-I explore the intersection of human agency, artificial intelligence, decentralized systems and digital evolution.
+Exploring human agency, AI, decentralized systems and digital evolution.
 
-**Diginthrope** is my evolving concept of human–digital identity: technology as an extension of agency, not a replacement for it.
+**Diginthrope** — human–digital identity, with technology as an extension of agency, not a replacement for it.
 
 > Build with purpose. Verify with evidence. Evolve with sovereignty.
 
